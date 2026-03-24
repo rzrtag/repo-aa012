@@ -1,0 +1,492 @@
+[
+  {
+    "target_id": "venezuela",
+    "start_ms": 41040,
+    "end_ms": 45680,
+    "center": [
+      -66.1109318,
+      8.0018709
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "western_hemisphere",
+    "start_ms": 45680,
+    "end_ms": 47400,
+    "center": [
+      115.7789548,
+      -31.6858089
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "china",
+    "start_ms": 58160,
+    "end_ms": 61319,
+    "center": [
+      104.999927,
+      35.000074
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "china",
+    "start_ms": 140400,
+    "end_ms": 142200,
+    "center": [
+      104.999927,
+      35.000074
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "brazil",
+    "start_ms": 142200,
+    "end_ms": 144320,
+    "center": [
+      -53.2,
+      -10.3333333
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "venezuela",
+    "start_ms": 144320,
+    "end_ms": 146120,
+    "center": [
+      -66.1109318,
+      8.0018709
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "washington_us",
+    "start_ms": 161920,
+    "end_ms": 166800,
+    "center": [
+      -77.0365427,
+      38.8950368
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "china",
+    "start_ms": 182200,
+    "end_ms": 183959,
+    "center": [
+      104.999927,
+      35.000074
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "china",
+    "start_ms": 283480,
+    "end_ms": 287960,
+    "center": [
+      104.999927,
+      35.000074
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "southern_china",
+    "start_ms": 296480,
+    "end_ms": 301080,
+    "center": [
+      -80.5810234,
+      35.3831683
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "myanmar",
+    "start_ms": 301080,
+    "end_ms": 304520,
+    "center": [
+      95.9999652,
+      17.1750495
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "yunnan_china",
+    "start_ms": 301080,
+    "end_ms": 304520,
+    "center": [
+      102.0,
+      25.0
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "china",
+    "start_ms": 308400,
+    "end_ms": 310039,
+    "center": [
+      104.999927,
+      35.000074
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "beijing_china",
+    "start_ms": 350840,
+    "end_ms": 352360,
+    "center": [
+      116.3912972,
+      39.9057136
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "china",
+    "start_ms": 352360,
+    "end_ms": 359280,
+    "center": [
+      104.999927,
+      35.000074
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "japan",
+    "start_ms": 362960,
+    "end_ms": 367359,
+    "center": [
+      139.2394179,
+      36.5748441
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "mountain_pass_us",
+    "start_ms": 471800,
+    "end_ms": 473000,
+    "center": [
+      -115.5449975,
+      35.4702601
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "us",
+    "start_ms": 473000,
+    "end_ms": 476360,
+    "center": [
+      -100.445882,
+      39.7837304
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "western_hemisphere",
+    "start_ms": 481640,
+    "end_ms": 486200,
+    "center": [
+      115.7789548,
+      -31.6858089
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "americas",
+    "start_ms": 489480,
+    "end_ms": 494280,
+    "center": [
+      -107.4123106,
+      24.7951304
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "caracas_venezuela",
+    "start_ms": 539720,
+    "end_ms": 543560,
+    "center": [
+      -66.9146008,
+      10.5060934
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "brazil",
+    "start_ms": 553800,
+    "end_ms": 558439,
+    "center": [
+      -53.2,
+      -10.3333333
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "venezuela",
+    "start_ms": 564600,
+    "end_ms": 567160,
+    "center": [
+      -66.1109318,
+      8.0018709
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "puerto_rico_us",
+    "start_ms": 611320,
+    "end_ms": 614760,
+    "center": [
+      -66.4858295,
+      18.2247706
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "creech_air_force_base_nevada_us",
+    "start_ms": 629160,
+    "end_ms": 633080,
+    "center": [
+      -115.6714563,
+      36.5887542
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "nevada_us",
+    "start_ms": 629160,
+    "end_ms": 633080,
+    "center": [
+      -116.853722,
+      39.5158825
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "puerto_rico_us",
+    "start_ms": 643880,
+    "end_ms": 650120,
+    "center": [
+      -66.4858295,
+      18.2247706
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "venezuela",
+    "start_ms": 658760,
+    "end_ms": 664280,
+    "center": [
+      -66.1109318,
+      8.0018709
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "venezuela",
+    "start_ms": 673479,
+    "end_ms": 676839,
+    "center": [
+      -66.1109318,
+      8.0018709
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "venezuela",
+    "start_ms": 698120,
+    "end_ms": 700280,
+    "center": [
+      -66.1109318,
+      8.0018709
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "venezuela",
+    "start_ms": 709480,
+    "end_ms": 712200,
+    "center": [
+      -66.1109318,
+      8.0018709
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "petro_pr_venezuela",
+    "start_ms": 724280,
+    "end_ms": 725240,
+    "center": [
+      -78.7982841,
+      21.757462
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "china",
+    "start_ms": 789400,
+    "end_ms": 793880,
+    "center": [
+      104.999927,
+      35.000074
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "united_states",
+    "start_ms": 835319,
+    "end_ms": 837720,
+    "center": [
+      -100.445882,
+      39.7837304
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  },
+  {
+    "target_id": "venezuela",
+    "start_ms": 835319,
+    "end_ms": 837720,
+    "center": [
+      -66.1109318,
+      8.0018709
+    ],
+    "zoom": 13.5,
+    "pitch": 45.0,
+    "bearing": 0.0,
+    "sky_color_hex": "#0a0a09",
+    "worldmonitor_layer": null
+  }
+]

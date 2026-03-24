@@ -1,0 +1,456 @@
+[90mRemotion root directory:[39m [90mC:\projects\Agent_Workspace\facility\workspaces\_imagine-factory\render_engine[39m
+[90mApplied configuration from C:\projects\Agent_Workspace\facility\workspaces\_imagine-factory\render_engine\remotion.config.ts.[39m
+[90mChecking if[39m [90msrc/index.ts[39m [90mis the entry file[39m
+[90m[90mEntry point = C:\projects\Agent_Workspace\facility\workspaces\_imagine-factory\render_engine\src\index.ts (argument passed - found in cwd)[39m[90m[39m
+[90mEnsuring browser executable[39m
+[90mEnsured browser is available.[39m
+[40m openBrowser() [49m [90mOpening browser: gl = angle, executable = C:\projects\Agent_Workspace\facility\workspaces\_imagine-factory\render_engine\node_modules\.remotion\chrome-headless-shell\win64\chrome-headless-shell-win64\chrome-headless-shell.exe, enableMultiProcessOnLinux = true[39m
+Bundling 6%
+Bundling 19%
+Bundling 63%
+Bundling 69%
+Bundling 74%
+Bundling 80%
+Bundling 85%
+Bundling 90%
+Bundling 95%
+Bundling 100%
+Copying public dir 258.1 MB
+Copying public dir 259.8 MB
+[90mBundling done in 1603ms[39m
+[90mCopying done in 32ms[39m
+Getting composition
+[90mBundled under[39m [90mC:\Users\Admin\AppData\Local\Temp\remotion-webpack-bundle-QLJird[39m
+[90mCreated directory for temporary files[39m [90mC:\Users\Admin\AppData\Local\Temp\remotion-v4.0.438-assetsit7vkuj52r[39m
+[40m compositor [49m [90mStarting Rust process. Max video cache size: 20000MB, max threads = 2[39m
+ chrome  [0323/152918.963:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Loading root component - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" handle was cleared after 1ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Loading root component - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" handle was cleared after 1ms[39m[90m[39m
+[40m Tab 0, delayRender() [49m [90m[90m"Waiting for root component to load - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" handle was cleared after 2ms[39m[90m[39m
+ chrome  [0323/152918.980:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Waiting for root component to load - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" handle was cleared after 2ms", source: http://localhost:3000/bundle.js (53400)
+[40m selectComposition() [49m [90mRunning calculateMetadata()...[39m
+ console.error  Not allowed to load local resource: file:///C:/projects/Agent_Workspace/facility/workspaces/projects/prototype_aok/inputs/audio/master.wav
+ chrome  [0323/152918.989:INFO:CONSOLE:0] "Not allowed to load local resource: file:///C:/projects/Agent_Workspace/facility/workspaces/projects/prototype_aok/inputs/audio/master.wav", source: http://localhost:3000/index.html (0)
+ chrome  [0323/152918.989:INFO:CONSOLE:3042] "[SYNC] Master audio not found for duration check, falling back to JSON.", source: http://localhost:3000/bundle.js (3042)
+ Tab 0, src/Root.tsx:56  [SYNC] Master audio not found for duration check, falling back to JSON.
+[40m Tab 0, delayRender() [49m [90m[90m"Running the calculateMetadata() function for composition WorldViewTest" handle was cleared after 2ms[39m[90m[39m
+ chrome  [0323/152918.989:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Running the calculateMetadata() function for composition WorldViewTest" handle was cleared after 2ms", source: http://localhost:3000/bundle.js (53400)
+[40m selectComposition() [49m [90mcalculateMetadata() took 3ms[39m
+[90mComposition = WorldViewTest (Passed as argument)[39m
+[90mCodec = h264 (derived from out name)[39m
+[90mOutput = out/video.mp4[39m
+[90mConcurrency = 1x[39m
+[40m renderMedia() [49m [90mFree memory:[39m [90m90541830144[39m [90mEstimated usage parallel encoding[39m [90m8294400000[39m
+[40m renderMedia() [49m [90mUsing concurrency:[39m [90m1[39m
+[40m renderMedia() [49m [90mdelayRender() timeout:[39m [90m30000[39m
+[40m renderMedia() [49m [90mCodec supports parallel rendering:[39m [90mtrue[39m
+[40m renderMedia() [49m [90mParallel encoding is enabled.[39m
+[40m renderMedia() [49m [90mRendering frames 0-60[39m
+[40m stitchFramesToVideo() [49m [90mEncoder: libx264, hardware accelerated: false[39m
+[40m prespawnFfmpeg() [49m [90mGenerated FFMPEG command:[39m
+[40m prespawnFfmpeg() [49m [90m-r,60 -f,image2pipe -s,3840x2160 -vcodec,mjpeg -i,- -c:v,libx264 -pix_fmt,yuv420p -video_track_timescale,90000 -crf,18 -y C:\Users\Admin\AppData\Local\Temp\react-motion-render43jQH4\pre-encode.mp4[39m
+Rendered 0/61
+ chrome  [0323/152919.280:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Loading root component - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" handle was cleared after 0ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Loading root component - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" handle was cleared after 0ms[39m[90m[39m
+[40m Tab 0, delayRender() [49m [90m[90m"Waiting for root component to load - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" handle was cleared after 2ms[39m[90m[39m
+ chrome  [0323/152919.286:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Waiting for root component to load - See https://remotion.dev/docs/troubleshooting/loading-root-component if you experience a timeout" handle was cleared after 2ms", source: http://localhost:3000/bundle.js (53400)
+ chrome  [0323/152919.349:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Waiting for Composition "WorldViewTest"" handle was cleared after 57ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Waiting for Composition "WorldViewTest"" handle was cleared after 57ms[39m[90m[39m
+ chrome  [0323/152919.363:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Loading <Img> with src=/public/dossier.png" handle was cleared after 61ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Loading <Img> with src=/public/dossier.png" handle was cleared after 61ms[39m[90m[39m
+ chrome  [0323/152919.598:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Initializing 3D MapLibre Engine" handle was cleared after 300ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Initializing 3D MapLibre Engine" handle was cleared after 300ms[39m[90m[39m
+ chrome  [0323/152919.631:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 0" handle was cleared after 0ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 0" handle was cleared after 0ms[39m[90m[39m
+ chrome  [0323/152919.956:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 0" handle was cleared after 328ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 0" handle was cleared after 328ms[39m[90m[39m
+[90mStarting download [0]:[39m [90mhttp://localhost:3000/d3e50477d7caa1ad.wav[39m
+Rendered 1/61, time remaining: 1m 6s
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 1" handle was cleared after 1ms[39m[90m[39m
+ chrome  [0323/152920.117:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 1" handle was cleared after 1ms", source: http://localhost:3000/bundle.js (53400)
+Rendered 2/61, time remaining: 37s
+ chrome  [0323/152920.473:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 1" handle was cleared after 338ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 1" handle was cleared after 338ms[39m[90m[39m
+ chrome  [0323/152920.500:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 2" handle was cleared after 16ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 2" handle was cleared after 16ms[39m[90m[39m
+ chrome  [0323/152920.839:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 2" handle was cleared after 340ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 2" handle was cleared after 340ms[39m[90m[39m
+Rendered 3/61, time remaining: 37s
+ chrome  [0323/152920.985:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 3" handle was cleared after 18ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 3" handle was cleared after 18ms[39m[90m[39m
+ chrome  [0323/152921.322:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 3" handle was cleared after 338ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 3" handle was cleared after 338ms[39m[90m[39m
+Rendered 4/61, time remaining: 34s
+ chrome  [0323/152921.480:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 4" handle was cleared after 27ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 4" handle was cleared after 27ms[39m[90m[39m
+ chrome  [0323/152921.805:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 4" handle was cleared after 325ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 4" handle was cleared after 325ms[39m[90m[39m
+Rendered 5/61, time remaining: 32s
+ chrome  [0323/152921.972:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 5" handle was cleared after 32ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 5" handle was cleared after 32ms[39m[90m[39m
+ chrome  [0323/152922.289:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 5" handle was cleared after 318ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 5" handle was cleared after 318ms[39m[90m[39m
+Rendered 6/61, time remaining: 31s
+ chrome  [0323/152922.442:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 6" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 6" handle was cleared after 25ms[39m[90m[39m
+ chrome  [0323/152922.772:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 6" handle was cleared after 330ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 6" handle was cleared after 330ms[39m[90m[39m
+Rendered 7/61, time remaining: 30s
+ chrome  [0323/152922.919:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 7" handle was cleared after 24ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 7" handle was cleared after 24ms[39m[90m[39m
+ chrome  [0323/152923.239:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 7" handle was cleared after 321ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 7" handle was cleared after 321ms[39m[90m[39m
+Rendered 8/61, time remaining: 28s
+ chrome  [0323/152923.404:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 8" handle was cleared after 30ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 8" handle was cleared after 30ms[39m[90m[39m
+ chrome  [0323/152923.722:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 8" handle was cleared after 318ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 8" handle was cleared after 318ms[39m[90m[39m
+Rendered 9/61, time remaining: 27s
+ chrome  [0323/152923.870:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 9" handle was cleared after 23ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 9" handle was cleared after 23ms[39m[90m[39m
+ chrome  [0323/152924.189:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 9" handle was cleared after 320ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 9" handle was cleared after 320ms[39m[90m[39m
+Rendered 10/61, time remaining: 27s
+ chrome  [0323/152924.341:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 10" handle was cleared after 24ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 10" handle was cleared after 24ms[39m[90m[39m
+ chrome  [0323/152924.655:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 10" handle was cleared after 314ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 10" handle was cleared after 314ms[39m[90m[39m
+Rendered 11/61, time remaining: 26s
+ chrome  [0323/152924.808:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 11" handle was cleared after 23ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 11" handle was cleared after 23ms[39m[90m[39m
+ chrome  [0323/152925.138:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 11" handle was cleared after 331ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 11" handle was cleared after 331ms[39m[90m[39m
+Rendered 12/61, time remaining: 25s
+ chrome  [0323/152925.288:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 12" handle was cleared after 22ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 12" handle was cleared after 22ms[39m[90m[39m
+ chrome  [0323/152925.621:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 12" handle was cleared after 334ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 12" handle was cleared after 334ms[39m[90m[39m
+Rendered 13/61, time remaining: 24s
+ chrome  [0323/152925.769:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 13" handle was cleared after 23ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 13" handle was cleared after 23ms[39m[90m[39m
+ chrome  [0323/152926.087:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 13" handle was cleared after 318ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 13" handle was cleared after 318ms[39m[90m[39m
+Rendered 14/61, time remaining: 24s
+ chrome  [0323/152926.235:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 14" handle was cleared after 22ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 14" handle was cleared after 22ms[39m[90m[39m
+ chrome  [0323/152926.555:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 14" handle was cleared after 320ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 14" handle was cleared after 320ms[39m[90m[39m
+Rendered 15/61, time remaining: 23s
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 15" handle was cleared after 0ms[39m[90m[39m
+ chrome  [0323/152926.682:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 15" handle was cleared after 0ms", source: http://localhost:3000/bundle.js (53400)
+Rendered 16/61, time remaining: 22s
+ chrome  [0323/152927.022:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 15" handle was cleared after 315ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 15" handle was cleared after 315ms[39m[90m[39m
+ chrome  [0323/152927.057:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 16" handle was cleared after 24ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 16" handle was cleared after 24ms[39m[90m[39m
+Rendered 16/61, time remaining: 22s
+ chrome  [0323/152927.372:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 16" handle was cleared after 316ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 16" handle was cleared after 316ms[39m[90m[39m
+Rendered 17/61, time remaining: 21s
+ chrome  [0323/152927.526:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 17" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 17" handle was cleared after 26ms[39m[90m[39m
+Rendered 17/61, time remaining: 21s
+ chrome  [0323/152927.856:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 17" handle was cleared after 331ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 17" handle was cleared after 331ms[39m[90m[39m
+Rendered 18/61, time remaining: 21s
+ chrome  [0323/152928.008:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 18" handle was cleared after 24ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 18" handle was cleared after 24ms[39m[90m[39m
+Rendered 18/61, time remaining: 21s
+ chrome  [0323/152928.322:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 18" handle was cleared after 314ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 18" handle was cleared after 314ms[39m[90m[39m
+Rendered 19/61, time remaining: 20s
+ chrome  [0323/152928.476:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 19" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 19" handle was cleared after 25ms[39m[90m[39m
+Rendered 19/61, time remaining: 20s
+ chrome  [0323/152928.790:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 19" handle was cleared after 315ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 19" handle was cleared after 315ms[39m[90m[39m
+Rendered 20/61, time remaining: 20s
+ chrome  [0323/152928.915:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 20" handle was cleared after 1ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 20" handle was cleared after 1ms[39m[90m[39m
+Rendered 20/61, time remaining: 20s
+ chrome  [0323/152929.272:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 20" handle was cleared after 333ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 20" handle was cleared after 333ms[39m[90m[39m
+Rendered 21/61, time remaining: 19s
+ chrome  [0323/152929.425:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 21" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 21" handle was cleared after 25ms[39m[90m[39m
+ chrome  [0323/152929.756:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 21" handle was cleared after 331ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 21" handle was cleared after 331ms[39m[90m[39m
+Rendered 21/61, time remaining: 19s
+Rendered 22/61, time remaining: 19s
+ chrome  [0323/152929.909:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 22" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 22" handle was cleared after 25ms[39m[90m[39m
+ chrome  [0323/152930.238:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 22" handle was cleared after 330ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 22" handle was cleared after 330ms[39m[90m[39m
+Rendered 22/61, time remaining: 19s
+Rendered 23/61, time remaining: 18s
+ chrome  [0323/152930.386:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 23" handle was cleared after 0ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 23" handle was cleared after 0ms[39m[90m[39m
+Rendered 24/61, time remaining: 17s
+ chrome  [0323/152930.737:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 23" handle was cleared after 321ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 23" handle was cleared after 321ms[39m[90m[39m
+ chrome  [0323/152930.773:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 24" handle was cleared after 23ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 24" handle was cleared after 23ms[39m[90m[39m
+Rendered 24/61, time remaining: 17s
+ chrome  [0323/152931.089:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 24" handle was cleared after 317ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 24" handle was cleared after 317ms[39m[90m[39m
+Rendered 25/61, time remaining: 17s
+ chrome  [0323/152931.246:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 25" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 25" handle was cleared after 26ms[39m[90m[39m
+Rendered 25/61, time remaining: 17s
+ chrome  [0323/152931.555:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 25" handle was cleared after 310ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 25" handle was cleared after 310ms[39m[90m[39m
+Rendered 26/61, time remaining: 17s
+ chrome  [0323/152931.716:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 26" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 26" handle was cleared after 25ms[39m[90m[39m
+Rendered 26/61, time remaining: 17s
+ chrome  [0323/152932.038:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 26" handle was cleared after 323ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 26" handle was cleared after 323ms[39m[90m[39m
+Rendered 27/61, time remaining: 16s
+ chrome  [0323/152932.198:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 27" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 27" handle was cleared after 26ms[39m[90m[39m
+Rendered 27/61, time remaining: 16s
+ chrome  [0323/152932.521:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 27" handle was cleared after 324ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 27" handle was cleared after 324ms[39m[90m[39m
+Rendered 28/61, time remaining: 16s
+ chrome  [0323/152932.691:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 28" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 28" handle was cleared after 25ms[39m[90m[39m
+Rendered 28/61, time remaining: 16s
+ chrome  [0323/152933.021:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 28" handle was cleared after 330ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 28" handle was cleared after 330ms[39m[90m[39m
+Rendered 29/61, time remaining: 15s
+ chrome  [0323/152933.215:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 29" handle was cleared after 27ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 29" handle was cleared after 27ms[39m[90m[39m
+Rendered 29/61, time remaining: 15s
+ chrome  [0323/152933.538:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 29" handle was cleared after 323ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 29" handle was cleared after 323ms[39m[90m[39m
+Rendered 30/61, time remaining: 15s
+ chrome  [0323/152933.716:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 30" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 30" handle was cleared after 26ms[39m[90m[39m
+Rendered 30/61, time remaining: 15s
+ chrome  [0323/152934.038:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 30" handle was cleared after 322ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 30" handle was cleared after 322ms[39m[90m[39m
+Rendered 31/61, time remaining: 14s
+ chrome  [0323/152934.218:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 31" handle was cleared after 27ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 31" handle was cleared after 27ms[39m[90m[39m
+Rendered 31/61, time remaining: 14s
+ chrome  [0323/152934.538:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 31" handle was cleared after 321ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 31" handle was cleared after 321ms[39m[90m[39m
+Rendered 32/61, time remaining: 14s
+ chrome  [0323/152934.719:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 32" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 32" handle was cleared after 25ms[39m[90m[39m
+Rendered 32/61, time remaining: 14s
+ chrome  [0323/152935.038:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 32" handle was cleared after 320ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 32" handle was cleared after 320ms[39m[90m[39m
+Rendered 33/61, time remaining: 13s
+ chrome  [0323/152935.222:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 33" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 33" handle was cleared after 26ms[39m[90m[39m
+Rendered 33/61, time remaining: 13s
+ chrome  [0323/152935.538:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 33" handle was cleared after 317ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 33" handle was cleared after 317ms[39m[90m[39m
+Rendered 34/61, time remaining: 13s
+ chrome  [0323/152935.723:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 34" handle was cleared after 27ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 34" handle was cleared after 27ms[39m[90m[39m
+Rendered 34/61, time remaining: 13s
+ chrome  [0323/152936.038:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 34" handle was cleared after 316ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 34" handle was cleared after 316ms[39m[90m[39m
+Rendered 35/61, time remaining: 12s
+ chrome  [0323/152936.219:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 35" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 35" handle was cleared after 25ms[39m[90m[39m
+Rendered 35/61, time remaining: 12s
+ chrome  [0323/152936.538:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 35" handle was cleared after 320ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 35" handle was cleared after 320ms[39m[90m[39m
+Rendered 36/61, time remaining: 12s
+ chrome  [0323/152936.722:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 36" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 36" handle was cleared after 25ms[39m[90m[39m
+Rendered 36/61, time remaining: 12s
+ chrome  [0323/152937.038:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 36" handle was cleared after 316ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 36" handle was cleared after 316ms[39m[90m[39m
+Rendered 37/61, time remaining: 11s
+ chrome  [0323/152937.218:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 37" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 37" handle was cleared after 25ms[39m[90m[39m
+Rendered 37/61, time remaining: 11s
+ chrome  [0323/152937.537:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 37" handle was cleared after 320ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 37" handle was cleared after 320ms[39m[90m[39m
+Rendered 38/61, time remaining: 11s
+ chrome  [0323/152937.715:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 38" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 38" handle was cleared after 26ms[39m[90m[39m
+Rendered 38/61, time remaining: 11s
+ chrome  [0323/152938.038:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 38" handle was cleared after 324ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 38" handle was cleared after 324ms[39m[90m[39m
+Rendered 39/61, time remaining: 10s
+ chrome  [0323/152938.217:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 39" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 39" handle was cleared after 25ms[39m[90m[39m
+Rendered 39/61, time remaining: 10s
+ chrome  [0323/152938.538:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 39" handle was cleared after 322ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 39" handle was cleared after 322ms[39m[90m[39m
+Rendered 40/61, time remaining: 10s
+ chrome  [0323/152938.714:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 40" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 40" handle was cleared after 25ms[39m[90m[39m
+ chrome  [0323/152939.038:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 40" handle was cleared after 324ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 40" handle was cleared after 324ms[39m[90m[39m
+Rendered 40/61, time remaining: 10s
+Rendered 41/61, time remaining: 9s
+ chrome  [0323/152939.222:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 41" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 41" handle was cleared after 26ms[39m[90m[39m
+ chrome  [0323/152939.537:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 41" handle was cleared after 316ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 41" handle was cleared after 316ms[39m[90m[39m
+Rendered 41/61, time remaining: 9s
+Rendered 42/61, time remaining: 9s
+ chrome  [0323/152939.721:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 42" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 42" handle was cleared after 26ms[39m[90m[39m
+ chrome  [0323/152940.038:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 42" handle was cleared after 317ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 42" handle was cleared after 317ms[39m[90m[39m
+Rendered 42/61, time remaining: 9s
+Rendered 43/61, time remaining: 8s
+ chrome  [0323/152940.219:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 43" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 43" handle was cleared after 25ms[39m[90m[39m
+ chrome  [0323/152940.538:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 43" handle was cleared after 320ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 43" handle was cleared after 320ms[39m[90m[39m
+Rendered 43/61, time remaining: 8s
+Rendered 44/61, time remaining: 8s
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 44" handle was cleared after 0ms[39m[90m[39m
+ chrome  [0323/152940.698:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 44" handle was cleared after 0ms", source: http://localhost:3000/bundle.js (53400)
+Rendered 45/61, time remaining: 7s
+ chrome  [0323/152941.055:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 44" handle was cleared after 330ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 44" handle was cleared after 330ms[39m[90m[39m
+ chrome  [0323/152941.092:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 45" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 45" handle was cleared after 25ms[39m[90m[39m
+Rendered 45/61, time remaining: 7s
+ chrome  [0323/152941.404:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 45" handle was cleared after 313ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 45" handle was cleared after 313ms[39m[90m[39m
+Rendered 46/61, time remaining: 7s
+ chrome  [0323/152941.589:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 46" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 46" handle was cleared after 25ms[39m[90m[39m
+Rendered 46/61, time remaining: 7s
+ chrome  [0323/152941.904:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 46" handle was cleared after 316ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 46" handle was cleared after 316ms[39m[90m[39m
+Rendered 47/61, time remaining: 6s
+ chrome  [0323/152942.075:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 47" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 47" handle was cleared after 26ms[39m[90m[39m
+Rendered 47/61, time remaining: 6s
+ chrome  [0323/152942.388:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 47" handle was cleared after 314ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 47" handle was cleared after 314ms[39m[90m[39m
+Rendered 48/61, time remaining: 6s
+ chrome  [0323/152942.566:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 48" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 48" handle was cleared after 26ms[39m[90m[39m
+Rendered 48/61, time remaining: 6s
+ chrome  [0323/152942.887:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 48" handle was cleared after 322ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 48" handle was cleared after 322ms[39m[90m[39m
+Rendered 49/61, time remaining: 5s
+ chrome  [0323/152943.067:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 49" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 49" handle was cleared after 26ms[39m[90m[39m
+Rendered 49/61, time remaining: 5s
+ chrome  [0323/152943.388:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 49" handle was cleared after 322ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 49" handle was cleared after 322ms[39m[90m[39m
+Rendered 50/61, time remaining: 5s
+ chrome  [0323/152943.571:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 50" handle was cleared after 27ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 50" handle was cleared after 27ms[39m[90m[39m
+Rendered 50/61, time remaining: 5s
+ chrome  [0323/152943.887:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 50" handle was cleared after 317ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 50" handle was cleared after 317ms[39m[90m[39m
+Rendered 51/61, time remaining: 4s
+ chrome  [0323/152944.071:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 51" handle was cleared after 32ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 51" handle was cleared after 32ms[39m[90m[39m
+Rendered 51/61, time remaining: 4s
+ chrome  [0323/152944.388:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 51" handle was cleared after 317ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 51" handle was cleared after 317ms[39m[90m[39m
+Rendered 52/61, time remaining: 4s
+ chrome  [0323/152944.565:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 52" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 52" handle was cleared after 25ms[39m[90m[39m
+Rendered 52/61, time remaining: 4s
+ chrome  [0323/152944.887:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 52" handle was cleared after 323ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 52" handle was cleared after 323ms[39m[90m[39m
+Rendered 53/61, time remaining: 3s
+ chrome  [0323/152945.069:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 53" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 53" handle was cleared after 26ms[39m[90m[39m
+Rendered 53/61, time remaining: 3s
+ chrome  [0323/152945.387:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 53" handle was cleared after 319ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 53" handle was cleared after 319ms[39m[90m[39m
+Rendered 54/61, time remaining: 3s
+ chrome  [0323/152945.566:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 54" handle was cleared after 25ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 54" handle was cleared after 25ms[39m[90m[39m
+Rendered 54/61, time remaining: 3s
+ chrome  [0323/152945.888:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 54" handle was cleared after 323ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 54" handle was cleared after 323ms[39m[90m[39m
+Rendered 55/61, time remaining: 2s
+ chrome  [0323/152946.068:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 55" handle was cleared after 27ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 55" handle was cleared after 27ms[39m[90m[39m
+Rendered 55/61, time remaining: 2s
+ chrome  [0323/152946.388:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 55" handle was cleared after 321ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 55" handle was cleared after 321ms[39m[90m[39m
+Rendered 56/61, time remaining: 2s
+ chrome  [0323/152946.548:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 56" handle was cleared after 0ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 56" handle was cleared after 0ms[39m[90m[39m
+Rendered 57/61, time remaining: 1s
+Rendered 57/61, time remaining: 1s
+ chrome  [0323/152946.888:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 56" handle was cleared after 315ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 56" handle was cleared after 315ms[39m[90m[39m
+ chrome  [0323/152946.921:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 57" handle was cleared after 22ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 57" handle was cleared after 22ms[39m[90m[39m
+ chrome  [0323/152947.238:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 57" handle was cleared after 318ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 57" handle was cleared after 318ms[39m[90m[39m
+Rendered 57/61, time remaining: 1s
+Rendered 58/61, time remaining: 1s
+ chrome  [0323/152947.417:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 58" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 58" handle was cleared after 26ms[39m[90m[39m
+ chrome  [0323/152947.737:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 58" handle was cleared after 320ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 58" handle was cleared after 320ms[39m[90m[39m
+Rendered 58/61, time remaining: 1s
+Rendered 59/61, time remaining: 0s
+ chrome  [0323/152947.918:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 59" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 59" handle was cleared after 26ms[39m[90m[39m
+ chrome  [0323/152948.237:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 59" handle was cleared after 320ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 59" handle was cleared after 320ms[39m[90m[39m
+Rendered 59/61, time remaining: 0s
+Rendered 60/61, time remaining: 0s
+ chrome  [0323/152948.422:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Setting the current frame to 60" handle was cleared after 26ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Setting the current frame to 60" handle was cleared after 26ms[39m[90m[39m
+ chrome  [0323/152948.737:INFO:CONSOLE:53400] "Symbol(__remotion_tag_delayRender()) Symbol(__remotion_level_verbose) "Rendering 3D frame 60" handle was cleared after 316ms", source: http://localhost:3000/bundle.js (53400)
+[40m Tab 0, delayRender() [49m [90m[90m"Rendering 3D frame 60" handle was cleared after 316ms[39m[90m[39m
+Rendered 60/61, time remaining: 0s
+Rendered 61/61
+[40m compositor [49m [90mFreed memory from compositor[39m
+Encoded 22/61
+Encoded 49/61
+[90mRendering frames done in[39m [90m30928ms[39m
+[40m stitchFramesToVideo() [49m [90maudioCodec[39m [90maac[39m
+[40m stitchFramesToVideo() [49m [90mpixelFormat[39m [90myuv420p[39m
+[40m stitchFramesToVideo() [49m [90mcodec[39m [90mh264[39m
+[40m stitchFramesToVideo() [49m [90mshouldRenderAudio[39m [90mtrue[39m
+[40m stitchFramesToVideo() [49m [90mshouldRenderVideo[39m [90mtrue[39m
+[40m audio [49m [90masset positions[39m [90m[{"src":"C:\\Users\\Admin\\AppData\\Local\\Temp\\remotion-v4.0.438-assetsit7vkuj52r\\remotion-assets-dir\\5830485415644944.wav","type":"audio","duration":61,"id":"audio-0.4927290806081146-0-0-7200","startInVideo":0,"trimLeft":0,"volume":1,"playbackRate":1,"toneFrequency":1,"audioStartFrame":0,"audioStreamIndex":0}][39m
+[90mPreprocessing audio track:[39m [90m"-hide_banner -i C:\\Users\\Admin\\AppData\\Local\\Temp\\remotion-v4.0.438-assetsit7vkuj52r\\remotion-assets-dir\\5830485415644944.wav -ac 2 -filter_script:a C:\\Users\\Admin\\AppData\\Local\\Temp\\remotion-v4.0.438-assetsit7vkuj52r\\remotion-complex-filter\\complex-filter-07679290940405257.txt -c:a pcm_s16le -ar 48000 -y C:\\Users\\Admin\\AppData\\Local\\Temp\\remotion-v4.0.438-assetsit7vkuj52r\\remotion-audio-mixing\\0.wav"[39m [90mFilter:[39m [90m[0:a]aformat=sample_fmts=s16:sample_rates=48000,atrim=0us:1016666.6666666666us[a0][39m
+[40m audio [49m [90mEncoding progress: 70%[39m
+[90mPreprocessed audio track[39m [90m56ms[39m
+[40m audio [49m [90mEncoding progress: 70%[39m
+[90mMerging audio tracks[39m [90mCommand:[39m [90mffmpeg -hide_banner -i C:\Users\Admin\AppData\Local\Temp\remotion-v4.0.438-assetsit7vkuj52r\remotion-audio-mixing\0.wav -filter_complex_script C:\Users\Admin\AppData\Local\Temp\remotion-v4.0.438-assetsit7vkuj52r\remotion-complex-filter\complex-filter-030241132554058603.txt -c:a pcm_s16le -map [outputaudio] -y C:\Users\Admin\AppData\Local\Temp\remotion-v4.0.438-assetsit7vkuj52r\remotion-audio-preprocessing\merged.wav[39m [90mComplex filter script:[39m [90m[0:a]acopy[padded0];[padded0]amix=inputs=1:dropout_transition=0:normalize=0[outputaudio][39m
+[40m audio [49m [90mEncoding progress: 80%[39m
+[40m audio [49m [90mEncoding progress: 80%[39m
+[40m audio [49m [90mEncoding progress: 100%[39m
+[40m stitchFramesToVideo() [49m [90mEncoder: libx264, hardware accelerated: false[39m
+[40m stitchFramesToVideo() [49m [90mGenerated final FFmpeg command:[39m
+[40m stitchFramesToVideo() [49m [90m-i C:\Users\Admin\AppData\Local\Temp\react-motion-render43jQH4\pre-encode.mp4 -i C:\Users\Admin\AppData\Local\Temp\remotion-v4.0.438-assetsit7vkuj52r\remotion-audio-preprocessing\audio.aac -c:a copy -c:v copy -movflags faststart -map_metadata -1 -metadata comment=Made with Remotion 4.0.438 -y C:\projects\Agent_Workspace\facility\workspaces\_imagine-factory\render_engine\out\video.mp4[39m
+Encoded 61/61
+[90mStitching done in[39m [90m242ms[39m
+[34m+                    out/video.mp4[39m [90m2.6 MB[39m
+[90mSlowest frames:[39m
+[90m  Frame 0 (1110.000ms)[39m
+[90m  Frame 2 (686.000ms)[39m
+[90m  Frame 3 (489.000ms)[39m
+[90m  Frame 5 (483.000ms)[39m
+[90m  Frame 7 (482.000ms)[39m
+[90m  Frame 6 (478.000ms)[39m
+[90m  Frame 4 (477.000ms)[39m
+[90m  Frame 8 (470.000ms)[39m
+[90m  Frame 9 (468.000ms)[39m
+[90m  Frame 1 (166.000ms)[39m
+[90mRender performance:[39m
+[90m  capture => 128ms (n = 61)[39m
+[90m  piping => 0ms (n = 61)[39m
+[90mCleaning up...[39m
+[90mCleanup job "Delete C:\Users\Admin\AppData\Local\Temp\remotion-webpack-bundle-QLJird" done[39m
+[90mCleanup job "Cleanup bundle" done[39m
+[90mReceived SIGTERM signal. Killing browser process[39m
+[90mCleanup job "Closing browser instance" done[39m
+[90mCleanup job "Close server" done[39m
+[90mCleanup job "Delete C:\Users\Admin\AppData\Local\Temp\react-motion-render43jQH4" done[39m
+[90mCleanup done in 454ms[39m
